@@ -38,7 +38,7 @@
     "eslint": "^10.6.0",
     "essor": "^0.0.17-beta.7",
     "faked-promise": "^2.2.2",
-    "glob": "^13.0.6",
+    "glob": "^14.0.0",
     "jsdom": "^29.1.1",
     "lint-staged": "^17.0.8",
     "picocolors": "^1.1.1",
